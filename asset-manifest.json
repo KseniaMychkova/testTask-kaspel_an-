@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/testTask-kaspel_an-/static/css/main.6fe3c35c.css",
+    "main.js": "/testTask-kaspel_an-/static/js/main.77d101e8.js",
+    "index.html": "/testTask-kaspel_an-/index.html",
+    "main.6fe3c35c.css.map": "/testTask-kaspel_an-/static/css/main.6fe3c35c.css.map",
+    "main.77d101e8.js.map": "/testTask-kaspel_an-/static/js/main.77d101e8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6fe3c35c.css",
+    "static/js/main.77d101e8.js"
+  ]
+}
